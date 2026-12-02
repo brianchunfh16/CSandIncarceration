@@ -4,6 +4,30 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Technology and Prison Education</title>
+  <style>
+    #assignment-paths {
+      background: #eef5f2;
+      color: #19342d;
+      border: 1px solid #9bb6aa;
+      border-radius: 12px;
+      margin-block: 1.5rem;
+      padding: clamp(1rem, 3vw, 1.75rem);
+    }
+    #assignment-paths h3 { margin-top: 0; }
+    #assignment-paths details {
+      background: #fff;
+      border: 1px solid #9bb6aa;
+      border-radius: 8px;
+      margin-block: .75rem;
+      padding: .75rem 1rem;
+    }
+    #assignment-paths details details { background: #f4f8f6; }
+    #assignment-paths summary { cursor: pointer; font-weight: 700; }
+    #assignment-paths summary:focus-visible {
+      outline: 2px solid #245a49;
+      outline-offset: 4px;
+    }
+  </style>
 </head>
 <body>
   <header>
@@ -62,6 +86,36 @@
     Otherwise, a routine technical problem can determine whether a student
     can turn in an assignment as required.
   </p>
+  <section id="assignment-paths" aria-labelledby="assignment-paths-title">
+    <h3 id="assignment-paths-title">One Assignment, Two Paths</h3>
+    <p>Imagine you have to write a short paper with headings and citations, then submit it by the deadline. Open either path to see what happens.</p>
+    <details>
+      <summary>The word processor works</summary>
+      <ol>
+        <li>Open a document and draft the paper.</li>
+        <li>Add headings and citations, then save and revise the draft.</li>
+        <li>Submit the finished document.</li>
+      </ol>
+      <p><strong>Outcome</strong> You submit the paper in the requested format and still have a copy.</p>
+    </details>
+    <details>
+      <summary>The word processor fails</summary>
+      <p>Your draft is due soon. Which option would you try first?</p>
+      <details>
+        <summary>Write in a comments box</summary>
+        <p>You can keep writing right away. Before you close the page, check whether it keeps a draft and whether you can copy your work somewhere safe. You may still need help submitting the paper in the required format.</p>
+      </details>
+      <details>
+        <summary>Ask for a backup submission method</summary>
+        <p>You ask whether the instructor can accept a handwritten copy or another file format. That could give you a clear way to submit, but you might have to wait for an answer while the deadline gets closer.</p>
+      </details>
+    </details>
+    <details>
+      <summary>What could the college have set up in advance?</summary>
+      <p>Give students a way to save a copy of their work and explain which backup formats the instructor accepts before the assignment is due. Include a contact for technical problems and explain what happens to the deadline if the software fails.</p>
+    </details>
+    <p>Inspired by Javier’s account in <a href="https://cherp.utah.edu/_resources/documents/publications/upep_breif9.pdf#page=4">Gaskill et al., page 4</a>. The steps show possible outcomes.</p>
+  </section>
     </section>
     <section id="access">
   <h2>Who controls access to the technology?</h2>
